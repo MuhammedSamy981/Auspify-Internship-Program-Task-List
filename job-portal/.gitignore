@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment variables (secrets/API keys)
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+
+# Logs and caches
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+

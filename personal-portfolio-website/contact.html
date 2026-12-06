@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Muhammad Samy Saber.">
+    <title>Contact | Muhammad Samy Saber</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation"><a class="brand"
+                href="index.html">MS<span>.</span></a><button class="menu-toggle" aria-label="Open navigation"
+                aria-expanded="false"><span></span><span></span><span></span></button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a class="active nav-cta" href="contact.html">Contact me <span>↗</span></a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="page-hero container">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h1>Let's start a <span>conversation.</span></h1>
+            <p class="lead">Have an opportunity, project, or question? Send me a message and I'll get back to you.</p>
+        </section>
+        <section class="section container contact-layout">
+            <div class="contact-details">
+                <h2>Let's connect.</h2>
+                <p>I'm open to junior developer opportunities, freelance projects, and collaborations.</p>
+                <a class="contact-item" href="mailto:mohamed981226@gmail.com">
+                    <span
+                        class="contact-icon">✉</span><span><small>EMAIL</small><strong>mohamed981226@gmail.com</strong></span>
+                    <span class="contact-arrow">↗</span></a><a class="contact-item"
+                    href="https://www.linkedin.com/in/muhammad-samy-dev/" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-icon">in</span>
+                    <span>
+                        <small>LINKEDIN</small>
+                        <strong>Connect with me</strong>
+                    </span>
+                    <span class="contact-arrow">↗</span>
+                </a>
+                <a class="contact-item" href="https://github.com/MuhammedSamy981" target="_blank"
+                    rel="noopener noreferrer"><span class="contact-icon">⌘</span>
+                    <span><small>GITHUB</small>
+                        <strong>Explore my code</strong>
+                    </span><span class="contact-arrow">↗</span></a>
+                <p class="edit-note">Update the email address and social links with your real profiles.</p>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-heading">
+                    <h2>Send a message</h2>
+                    <p>Fields marked with * are required.</p>
+                </div>
+                <label for="name">Your name *</label>
+                <input id="name" name="name" type="text" placeholder="John Doe" required minlength="2">
+                <label for="email">Email address *</label>
+                <input id="email" name="email" type="email" placeholder="john@example.com" required>
+                <label for="subject">Subject</label>
+                <input id="subject" name="subject" type="text" placeholder="How can I help?">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message..." required
+                    minlength="10"></textarea><button class="btn btn-primary" type="submit">Send message
+                    <span>↗</span></button>
+                <p class="form-note" id="formNote" role="status">This demo opens your default email application. It does
+                    not send or store messages on a server.</p>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-inner"><a class="brand" href="index.html">MS<span>.</span></a>
+            <p>Designed &amp; built with HTML, CSS and JavaScript.</p>
+            <p>© <span class="year"></span> Muhammad Samy Saber</p>
+        </div>
+    </footer>
+</body>
+
+</html>
